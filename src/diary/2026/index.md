@@ -3,6 +3,18 @@ title: "2026"
 layout: layouts/post.njk
 ---
 
+## November 26
+- A [repo](https://github.com/violinapopova/effect-ts-playground) from a talk (meh) about using effect-ts with react.
+
+## November 21
+- [Website](https://mad9013.vercel.app) with materials for the _Cross-Platform Web Design_ course within the program _Mobile Application Design and Developmenti_. This is an html/css course taught at Algonquin College in Ottawa.
+
+## November 17
+- Carnegie Mellon University publishes multiple computer science courses for free on youtube:
+  - [youtube channel with playlists](https://www.youtube.com/@CMULearn/playlists)
+  - [web page of Carnegie Mellon Griffin school of computer science](https://www.cs.cmu.edu/learn/) that is publishing the materials
+  - [playlist of a database systems course](https://www.youtube.com/playlist?list=PLSE8ODhjZXjYMAgsGH-GtY5rJYZ6zjsd5)
+
 ## November 15
 - Jerome Hardaway created a [repo](https://github.com/Vets-Who-Code/ai-era-job-kit) with a "portfolio-first job search kit". I'm not sure it's any good; but saving this regardless.
 

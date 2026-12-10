@@ -18,6 +18,7 @@ published: true
 - [A channel of Stephen Winters, a professor in linguistics at University of Calgary](https://www.youtube.com/watch?v=EQ_n1LzuZuc) — contains a lot of videos on phonetics, although they are not systematized
 - [Prosody tutorial video series](https://nigelward.com/prosody/) — a list of short university-level lectures about prosody. ([Youtube playlist](https://www.youtube.com/playlist?list=PLCFybA0SDVTjbQQRxJ1p2NnirCw_tk_z7))
 - [Luke Nicholson's website Improve Your Accent](https://improveyouraccent.co.uk/)
+- [Simon Roper's youtube channel](https://www.youtube.com/@simonroper9218/videos) contains quite a lot of phonetic materials
 
 ## History of English
 - [History of the English Language, University of Konstanz, Sprint 2019](https://www.youtube.com/playlist?list=PLUj-3pwbaDzPsiXWCQDr0_pwMAYG-iGpe) — Although the university is in Germany, the professor is English
@@ -45,6 +46,8 @@ published: true
 - [Chaucer Metapage](https://chaucermetapage.org/) - has audio recordings of various Chaucer poems
 
 ## Shakespeare
+- [Shakespeare Network youtube channel](https://www.youtube.com/@ShakespeareNetwork) — contains a lot of theatrical and audiovisual productions of Shakespeare plays
+  - [Hamlet, BBC Radio 3 drama, with Kenneth Branagh as Hamlet](https://www.youtube.com/watch?v=gV2nQgS1puQ)
 - [Shakespeare After All: The Later Plays](https://www.youtube.com/playlist?list=PLaLOVNqqD-2HhqQG1BxUaQr0GpG8oN0DV) — a lecture course from Harvard
 - [Not Shakespeare: Elizabethan and Jacobean Popular Theatre](https://podcasts.ox.ac.uk/series/not-shakespeare-elizabethan-and-jacobean-popular-theatre), by Emma Smith, Oxford, 2009
 
@@ -65,6 +68,8 @@ published: true
 - [Arthur Holmes: A History of Philosophy](https://www.youtube.com/playlist?list=PL9GwT4_YRZdBf9nIUHs0zjrnUVl-KBNSM) - a series of lectures, Wheaton College
 - [History of Philosophy, by Leonard Peikoff](https://www.youtube.com/playlist?list=PLqsoWxJ-qmMuYO4AKp7NZ_qBy6gaj3cUv) - a perspective of an objectivist
 
+## Visual art
+- [A History of Western Art](https://www.youtube.com/playlist?list=PLa4rXuu_NApbJr-Zxc8zHTLaHQ5YwZeKN) — a playlist, by Dr. Lawrence Shafe, a guide at the Tate Museum
 
 
 ## Honorable mentions

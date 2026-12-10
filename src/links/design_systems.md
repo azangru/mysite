@@ -6,6 +6,11 @@ published: true
 
 Below is a list of mature design systems / pattern libraries, most of which are based on web components, and can be consulted for reference / inspiration on component names, techniques for building components, and options for setting up development playgrounds or documentation sites.
 
+## US Web Design System
+- Documentation site: https://designsystem.digital.gov
+- Github repo: https://github.com/uswds/uswds
+- Sadly, uses SASS
+
 ## Red Hat’s Design System
 - Has a branded part (RedHat design system, or RHDS), and a generic part (PatternFly)
   - RedHat design system [documentation site](https://ux.redhat.com/) and [repo](https://github.com/RedHat-UX/red-hat-design-system)

@@ -4,12 +4,12 @@ import {
 } from '@11ty/eleventy';
 import pluginRss from '@11ty/eleventy-plugin-rss';
 import pluginSyntaxHighlight from '@11ty/eleventy-plugin-syntaxhighlight';
-import bundlerPlugin from '@11ty/eleventy-plugin-bundle';
 import markdownIt from 'markdown-it';
-import yaml from 'js-yaml';
+import * as yaml from 'js-yaml';
 
 export default function(eleventyConfig) {
   eleventyConfig.addPassthroughCopy('src/assets');
+  eleventyConfig.addBundle("html");
 
   /**
    * For the Blog section
@@ -29,7 +29,6 @@ export default function(eleventyConfig) {
 
   eleventyConfig.addPlugin(pluginRss);
   eleventyConfig.addPlugin(pluginSyntaxHighlight);
-  eleventyConfig.addPlugin(bundlerPlugin);
   eleventyConfig.addPlugin(EleventyRenderPlugin);
   eleventyConfig.addPlugin(HtmlBasePlugin);
 

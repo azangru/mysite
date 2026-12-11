@@ -26,6 +26,7 @@ published: true
 
 ## History of the English literature
 - Ted Sherman, a very good English teacher, has a [youtube channel](https://www.youtube.com/channel/UCB_pokQ27mY3DGlGrSdNKKw/videos) with college-level lectures on the history of British literature as well as on the history of the English language
+- Scott Masson, an Associate professor of English, at Tyndale University in Canada, has a [youtube channel](https://www.youtube.com/@LitProf/playlists) with a variety of courses on the history of English literature. A [series of lectures on literary theory](https://www.youtube.com/playlist?list=PLKjwFyELc2SmVNoL4pkh6kGu8aLKxav2Q) seems to be quite interesting
 - [Masterpieces of British Literature to the Eighteenth Century](https://www.youtube.com/playlist?list=PLKkZIp6qDGfTikOKgt6WGC3iWeK3ta-vh) by John McNamara, University of Houston; recorded some time in early 2000s
 - [English 2105 -- British Literature: Beginnings to 1700](https://www.youtube.com/playlist?list=PLVnV4NOfHN4UIaU6Kr5E2i8lUFhY2gTX1) — a core course in the English Undergraduate Program at the University of Ottawa; summer 2020
 - [Introduction to literary studies](https://www.youtube.com/playlist?list=PLbj9TGSJCXPPCcihfH3JObj9oeCiiX-Ri)

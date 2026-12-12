@@ -1,7 +1,29 @@
 @import "global.css";
 @import "header.css";
 
+body {
+  display: grid;
+  grid-template-rows: [header] auto [main] 1fr;
+}
+
+header {
+  margin: initial;
+}
+
 main {
+  display: flex;
+  flex-direction: column;
   max-width: var(--content-width);
+  min-height: 100%;
   margin: 0 auto;
+}
+
+main > :has(+ .navigation-bottom) {
+  margin-bottom: 1.5rem;
+}
+
+.navigation-bottom {
+  align-self: flex-end;
+  justify-self: flex-end;
+  margin-top: auto;
 }

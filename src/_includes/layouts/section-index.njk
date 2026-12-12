@@ -3,9 +3,9 @@ layout: layouts/base.njk
 templateClass: tmpl-section-index
 ---
 
-{% block styles %}
-<link rel="stylesheet" href="/assets/css/section-index.css">
-{% endblock %}
+{% html "styles" %}
+  <link rel="stylesheet" href="/assets/css/section-index.css">
+{% endhtml %}
 
 
 {% include "components/header.njk" %}

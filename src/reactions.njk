@@ -1,24 +1,31 @@
 ---
+title: My Posts
 layout: layouts/section-index.njk
-eleventyExcludeFromCollections: true
-eleventyImport:
-  collections: ["reactions"]
+pagination:
+  data: collections.reactions
+  size: 2
+  alias: reactions
 ---
 
-<main>
+<h1>Reactions</h1>
+  
+{% for reaction in reactions %}
+  <article>
+    <h2>
+      {{ reaction.data.date | readableDate }}
+    </h2>
+    {{ reaction.content | safe }}
+  </article>
+{% endfor %}
 
-  <h1>Reactions</h1>
-
-  <ul>
-    {% for page in collections.reactions %}
-      <div>
-        <h2>
-          {{ page.data.date | readableDate }}
-        </h2>
-        {{ page.content | safe }}
-      </div>
-    {% endfor %}
-  </ul>
-
-
-</main>
+{% if pagination.href.previous or pagination.href.next %}
+  <nav aria-label="Pagination" class="navigation-bottom">
+      {% if pagination.href.previous %}
+        <a href="{{ pagination.href.previous }}">Newer</a>
+      {% endif %}
+      {% if pagination.href.next %}
+        <a href="{{ pagination.href.next }}">Older</a>
+      {% endif %}
+    </ol>
+  </nav>
+{% endif %}

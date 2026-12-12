@@ -86,6 +86,9 @@ published: true
 - A book [Speech and Language Processing](https://web.stanford.edu/~jurafsky/slp3/), by Dan Jurafsky and James H. Martin
 
 ## Machine learning
+- Practical Deep Learning for Coders, by Jeremy Howard
+  - [Playlist part 1](https://www.youtube.com/playlist?list=PLfYUBJiXbdtSvpQjSnJJ_PmDQB_VyT5iU); [playlist part 2](https://www.youtube.com/playlist?list=PLfYUBJiXbdtRUvTUYpLdfHHp9a58nWVXP)
+  - [A course recorded for fast.ai](https://www.youtube.com/watch?v=0oyCUWLL_fU) and published by FreeCodeCamp
 - [Andrej Karpathy: Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html)
 - [Machine Learning course by Andrew Ng - Stanford CS229, 2018 playlist](https://www.youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU)
 - Stanford CS230 — Deep Learning course by Andrew Ng

@@ -3,6 +3,9 @@ title: "2026"
 layout: layouts/post.njk
 ---
 
+## December 11
+- [React Paris 2026 playlist](https://www.youtube.com/playlist?list=PL53Z0yyYnpWhsizNWtlnyM7XWFUSw437J)
+
 ## November 26
 - A [repo](https://github.com/violinapopova/effect-ts-playground) from a talk (meh) about using effect-ts with react.
 

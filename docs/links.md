@@ -95,6 +95,8 @@ Examples of overall good personal websites
 - https://robbowen.digital - Robb Owen; kinda good I suppose?
 
 
+https://slashpages.net — list of conventional slash pages
+
 Styling
 - Tufte CSS: https://edwardtufte.github.io/tufte-css/
   - Font: ET-Book - https://github.com/edwardtufte/et-book

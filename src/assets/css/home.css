@@ -7,25 +7,40 @@ main {
 }
 
 h1 {
-  font-size: 5rem;
+  font-size: 3rem;
   /* font-size: clamp(30px, 12vw, 50px); */
   line-height: 1;
   margin: 0;
+  margin-bottom: 1em;
   font-family: 'Inter', sans-serif;
   text-align: center;
 }
 
-.occupation {
-  font-size: 2rem;
-  text-align: center  ;
+.toc {
+  display: grid;
+  grid-template-columns: fit-content 1fr;
+  column-gap: 2rem;
+  row-gap: 1rem;
 }
 
-nav {
-  display: flex;
-  justify-content: center;
-  margin-top: min(2rem, 20vh);
+.toc-item {
+  display: grid;
+  grid-column: 1/3;
+  grid-template-columns: subgrid;
+
+  a {
+    text-transform: uppercase;
+  }
+
+  p {
+    margin: 0;
+  }
 }
 
-nav ul {
-  width: fit-content;
+@media (width < 620px) {
+
+  .toc-item {
+    display: block;
+  }
+
 }

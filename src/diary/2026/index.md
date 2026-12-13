@@ -3,6 +3,15 @@ title: "2026"
 layout: layouts/post.njk
 ---
 
+## December 13
+- [All Day Hey 2026 playlist](https://www.youtube.com/playlist?list=PLXvnOKZ69XbZxBWipMuonbbMOV3n73TWj)
+- [Ffconf 2026 playlist](https://www.youtube.com/playlist?list=PLHqH8F6FsohI)
+- [NodeConfEU 2026 playlist](https://www.youtube.com/playlist?list=PLHJJhUxJCR0c)
+- [React Advanced 2026 on GitNation](https://gitnation.com/events/react-advanced-2026)
+
+## December 12
+- [A boxing teaching video by Tony Jeffries](https://www.youtube.com/watch?v=BV1wtKInZ5g)
+
 ## December 11
 - [React Paris 2026 playlist](https://www.youtube.com/playlist?list=PL53Z0yyYnpWhsizNWtlnyM7XWFUSw437J)
 

@@ -3,7 +3,11 @@ title: "2026"
 layout: layouts/post.njk
 ---
 
+## December 20
+- Massolit lectures on the Norman conquest — https://massolit.io/options/normans-in-england?auth=0&lesson=1727 
+
 ## December 13
+- [Did Shakespeare Really Write Shakespeare, by Tom Regnier, 2016](https://www.youtube.com/watch?v=OpFXD07_NYg) — a very good talk on Shakespeare authorship question from the perspective of "Oxfordians", i.e. those who favor the opinion that Shakespeare was pen name of Edward deVere, earl of Oxford
 - [All Day Hey 2026 playlist](https://www.youtube.com/playlist?list=PLXvnOKZ69XbZxBWipMuonbbMOV3n73TWj)
 - [Ffconf 2026 playlist](https://www.youtube.com/playlist?list=PLHqH8F6FsohI)
 - [NodeConfEU 2026 playlist](https://www.youtube.com/playlist?list=PLHJJhUxJCR0c)

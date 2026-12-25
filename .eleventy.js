@@ -22,8 +22,8 @@ export default function(eleventyConfig) {
     return filePath.replace(yearRegex, "$1-");
   });
 
-  eleventyConfig.addFilter('reactionPermalink', function (page) {
-    const permalink = `reactions/${page.fileSlug}/`;
+  eleventyConfig.addFilter('diaryPermalink', function (page) {
+    const permalink = `diary/${page.fileSlug}/`;
     return permalink;
   });
 
@@ -44,8 +44,8 @@ export default function(eleventyConfig) {
     return blogArticles;
   });
 
-  eleventyConfig.addCollection('reactions', (collection) => {
-    const entries = collection.getFilteredByGlob("src/reactions/**/*.md");
+  eleventyConfig.addCollection('diary', (collection) => {
+    const entries = collection.getFilteredByGlob("src/diary/**/*.md");
     entries.sort((a, b) => {
       return b.fileSlug.localeCompare(a.fileSlug);
     });

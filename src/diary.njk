@@ -2,19 +2,19 @@
 title: My Posts
 layout: layouts/section-index.njk
 pagination:
-  data: collections.reactions
+  data: collections.diary
   size: 2
-  alias: reactions
+  alias: diary
 ---
 
-<h1>Reactions</h1>
+<h1>Diary</h1>
   
-{% for reaction in reactions %}
+{% for item in diary %}
   <article>
     <h2>
-      {{ reaction.data.date | readableDate }}
+      {{ item.data.date | readableDate }}
     </h2>
-    {{ reaction.content | safe }}
+    {{ item.content | safe }}
   </article>
 {% endfor %}
 
